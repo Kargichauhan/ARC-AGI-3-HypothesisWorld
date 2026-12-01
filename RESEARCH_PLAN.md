@@ -72,3 +72,11 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## December 1: update-sensitive information
+
+Expected one-step belief movement selects supplied diagnostic actions (600/600 versus
+0/600) but assigns nonzero information to identical predictions in all 200 null cases.
+Outcome-independent additive belief drift defeats the semantic gate. Reject the score;
+implementation removed. Known reward/hazard controls pass; public benchmark skipped
+conditionally. See [research record](experiments/reports/2026-12-01-update-sensitive-information.md).
