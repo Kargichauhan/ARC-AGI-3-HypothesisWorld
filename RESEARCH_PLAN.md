@@ -72,3 +72,11 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## December 2: centered update dispersion rejected
+
+Centering simulated belief updates repairs identical-prediction drift but fails all
+200 compatible-refinement nulls: sparse surrogate outcomes still count omitted fields
+as mismatches. Candidate removed; production unchanged. See
+[experiment report](experiments/reports/2026-12-02-centered-update.md). Establish
+partial-outcome observation semantics before retrying update-based information scores.
