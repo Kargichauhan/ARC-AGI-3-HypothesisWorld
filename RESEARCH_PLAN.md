@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-03: observed-field updates rejected
+
+[Research report](experiments/reports/2026-12-03-observed-field-updates.md): ignoring
+missing actual fields and abstaining with no overlap preserved 200/200 ambiguous
+motion and colour rules, but rejected 0/200 vanished effects per field versus
+baseline 200/200. Both ambiguity and absence collapse to None. Candidate removed;
+public evaluation stopped at the synthetic gate. Distinguish known absence from
+unresolved aggregate values before changing belief updates or information scores.
