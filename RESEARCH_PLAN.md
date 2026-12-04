@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-04: three-state aggregate evidence rejected
+
+[Research report](experiments/reports/2026-12-04-three-state-evidence.md): distinguishing
+heterogeneous effects from empty aggregates preserves all 400 uncertain rules and
+retains all absence controls, but falsely rejects all 400 deformation probes whose
+motion/colour effects perception omits. Aggregate cardinality is insufficient evidence
+of field validity. Candidate removed after synthetic failure; public run skipped.
+Carry observation validity through perception before further belief-update changes.
