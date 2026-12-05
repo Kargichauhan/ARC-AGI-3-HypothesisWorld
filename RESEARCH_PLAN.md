@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-05: scene-wide motion validity rejected
+
+[Research report](experiments/reports/2026-12-05-motion-validity.md): carrying
+perception omission flags into belief updates repairs deformation and heterogeneous
+motion retention (0/200 to 200/200 each), but suppresses identifiable rigid-motion
+learning alongside unrelated deformation (200/200 to 0/200). Candidate removed;
+public evaluation skipped by the synthetic stopping rule. Explore object-scoped
+validity and object-scoped predictions before further scene-wide abstention rules.
