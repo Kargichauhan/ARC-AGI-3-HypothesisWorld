@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-06: object-scoped motion evidence rejected
+
+[Research report](experiments/reports/2026-12-06-scoped-motion.md): per-source-object
+motion evidence repairs deformation abstention (0/200 to 200/200) and preserves
+identifiable motion in mixed scenes, but falsely rejects all 200 compatible motion
+hypotheses under equal-cost identity ambiguity. Scope does not establish correspondence
+certainty. Candidate removed after the synthetic gate; public evaluation skipped.
+Future scoped likelihoods need correspondence uncertainty before policy integration.
