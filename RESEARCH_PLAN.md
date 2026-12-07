@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-07: reciprocal motion evidence rejected
+
+[Research report](experiments/reports/2026-12-07-reciprocal-motion.md): unique reciprocal
+matches correctly gate scoped updates in six synthetic families but fail all 200
+collinear global-assignment ties. Both full assignments have equal score despite a
+strict local best edge. Candidate removed; public evaluation skipped by stopping
+rule. Preserve alternative joint correspondences before claiming reliable identity
+from a local margin; no automatic scoped generator or policy improvement established.
