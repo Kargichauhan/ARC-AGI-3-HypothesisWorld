@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-08: joint-assignment consensus rejected
+
+[Research report](experiments/reports/2026-12-08-joint-motion.md): exact consensus
+across optimal partial correspondences preserves local/global ambiguity in 400/400
+cases and reliable controls, but rejects true identical-object swaps in 200/200.
+A unique heuristic optimum does not establish physical identity. Candidate removed;
+public evaluation skipped under the synthetic stopping rule. Further identity work
+needs intervention evidence or competing causal models, not another score certificate.
