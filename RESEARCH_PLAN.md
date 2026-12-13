@@ -72,3 +72,12 @@ research mechanism while leaving the official evaluation path and measurements s
    experiments where the framework exposes them.
 5. Add latent-state finite-state hypotheses for history-dependent effects, evaluated on
    held-out games with preregistered thresholds and seeds.
+
+## 2026-12-13: evidence-qualified root planning rejected
+
+[Research report](experiments/reports/2026-12-13-confidence-gate.md): a Wilson lower
+bound at the existing .68 root gate reduced false admissions to <=0.5% at fixed
+16/32-observation checkpoints in binary .5/.6 streams, but deterministic admission
+required nine observations versus one. It failed the frozen five-observation budget.
+Candidate removed; public evaluation skipped. Consider decision-valued uncertainty
+under an action budget rather than a hard confidence cutoff. No ARC completion claim.
